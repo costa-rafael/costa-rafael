@@ -57,11 +57,6 @@ I am interested in applying what I learn to real systems, especially in building
 <a href="https://shuffler.io/" target="_blank"><img src="https://img.shields.io/badge/Shuffle-5A0FC8?style=flat&logoColor=white" alt="Shuffle"/></a>
 <a href="https://learn.microsoft.com/sysinternals/downloads/sysmon" target="_blank"><img src="https://img.shields.io/badge/Sysmon-0078D4?style=flat&logoColor=white" alt="Sysmon"/></a>
 <a href="https://developer.mozilla.org/en-US/docs/Web/HTTP/CORS" target="_blank"><img src="https://img.shields.io/badge/CORS_&_API_Security-5C2D91?style=flat&logo=jsonwebtokens&logoColor=white" alt="CORS & API Security"/></a>
-<img src="https://img.shields.io/badge/Penetration_Testing-000000?style=flat&logoColor=white" alt="Penetration Testing"/>
-<img src="https://img.shields.io/badge/Threat_Modeling_(STRIDE)-B91C1C?style=flat&logoColor=white" alt="Threat Modeling"/>
-<img src="https://img.shields.io/badge/Cryptography_(RSA--PSS%2C_SHA--256)-1B3A57?style=flat&logoColor=white" alt="Cryptography"/>
-<img src="https://img.shields.io/badge/Web_Crawling-0EA5E9?style=flat&logoColor=white" alt="Web Crawling"/>
-<img src="https://img.shields.io/badge/NER_%26_PII_Detection-0EA5E9?style=flat&logoColor=white" alt="NER and PII Detection"/>
 <img src="https://img.shields.io/badge/Smart_Contracts_(Daml)-2E3440?style=flat&logoColor=white" alt="Smart Contracts (Daml)"/>
 </p>
 
@@ -75,37 +70,3 @@ I am interested in applying what I learn to real systems, especially in building
 </td>
 </tr>
 </table>
-
-## Projects
-
-**PII Exposure Scanner (C.U.S.C.A.)** · Sep 2026 – Present
-Web application that crawls public websites and detects potential personal data exposure. Hybrid detection engine combining regex with validation, fuzzy matching and Named Entity Recognition (NER), with configurable ignore patterns and masked output of detected values.
-`Python` `Web Crawling` `NER` `Regex` `Fuzzy Matching`
-
-**Security Audit of Systems and Digital Networks** · Sep 2026 – Dec 2026
-External OSINT footprinting of a domain, followed by a penetration test of a vulnerable virtual machine (reconnaissance, exploitation, evidence and CVE scoring).
-`Penetration Testing` `OSINT` `Vulnerability Assessment` `CVE Scoring`
-
-**linkding DevSecOps Pipeline** · Sep 2026 – Dec 2026
-STRIDE threat models with Data Flow Diagrams for linkding v1.46.2, plus a Jenkins CI/CD pipeline with automated security analysis of code, dependencies and container images, and security gates that block insecure builds. Reproducible with Docker Compose.
-`Jenkins` `Docker` `Docker Compose` `Threat Modeling (STRIDE)`
-
-**Federated SOC for Sintra** · Sep 2026 – Dec 2026
-Hybrid, multi-tenant SOC design with a VM lab (Wazuh, Shuffle, TheHive, Sysmon) and a ransomware playbook with measured detection and response times.
-`Wazuh` `TheHive` `Shuffle` `Sysmon`
-
-**Wine Supply Chain Traceability (Smart Contracts)** · Jun 2026 – Jul 2026
-Decentralised traceability smart contract in Daml for wine batches, with custody transfers, automated recalls, privacy-preserving public verification and automated functional tests.
-`Daml` `Smart Contracts` · [Repository](https://github.com/costa-rafael/IS_SmartContracts_Trabalho)
-
-**Iscte Digital Signature Platform** · Feb 2026 – Mar 2026
-Secure web platform for document signing and verification with RSA-PSS signatures, SHA-256 integrity checks, OTP, Google SSO and optional 2FA.
-`FastAPI` `MariaDB` `Docker` `NGINX` `Cryptography`
-
-**16-bit Processor** · Dec 2025
-Datapath, ALU and Control Unit designed and validated through simulation in Xilinx Vivado.
-`VHDL` `Xilinx Vivado` `Computer Architecture` · [Repository](https://github.com/costa-rafael/TDSI_AC_Projeto)
-
-**Comparative AI Paradigms** · Dec 2025
-Symbolic AI (rule-based systems), probabilistic reasoning (Bayesian networks) and machine learning (linear/logistic regression) in Python.
-`Python` `Bayesian Networks` `Scikit-Learn` · [Repository](https://github.com/costa-rafael/TDSI_IIA_Projeto/)
